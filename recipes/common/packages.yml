@@ -20,6 +20,7 @@ modules:
         - clang
         - lld
         - llvm
+        - DirectXShaderCompiler
         - patch
         - zlib-devel
         - bzip2
