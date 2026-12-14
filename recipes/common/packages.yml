@@ -17,6 +17,9 @@ modules:
         - zsh
         - gcc
         - gcc-c++
+        - clang
+        - lld
+        - llvm
         - patch
         - zlib-devel
         - bzip2
